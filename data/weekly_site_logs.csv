@@ -1,0 +1,6 @@
+date,shift,supervisor,workers_on_site,hours_worked,crane_active_hrs,crane_standby_hrs,notes
+2026-11-23,Day,Eng. Khalid,24,10,8,2,"Completed hydro-testing on Line 4B. Minor hydraulic leak spotted on 50T crane; isolated immediately."
+2026-11-24,Day,Eng. Khalid,26,10,9,1,"Normal progress on heat-exchanger bundle pull. Zero incidents."
+2026-11-25,Day,Eng. Tariq,22,10,4,6,"High wind gust >35 knots halted lifting ops for 6 hrs. Near-miss: unsecured scaffold plank reported and cleared."
+2026-11-26,Day,Eng. Tariq,25,10,8.5,1.5,"Flange bolt-up 85% complete. All Aramco work permits closed on time."
+2026-11-27,Day,Eng. Khalid,25,10,9,1,"Final QA/QC walkdown passed. Ready for Plant 4 handover."
